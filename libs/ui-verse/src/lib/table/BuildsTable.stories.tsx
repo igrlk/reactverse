@@ -124,7 +124,7 @@ export const SortedWithKeyboard: Story = {
 export const WithIgnoredRegion: Story = {
   render: (args) => (
     <div>
-      <p data-chromatic="ignore" style={{ fontFamily: 'monospace' }}>
+      <p data-chromatic="ignore" data-uiverify-ignore style={{ fontFamily: 'monospace' }}>
         Last synced: {new Date().toISOString()}
       </p>
       <BuildsTable {...args} />
