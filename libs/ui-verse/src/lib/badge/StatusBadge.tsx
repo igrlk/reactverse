@@ -41,6 +41,8 @@ export function StatusBadge({
       color={color}
       size={size}
       variant="light"
+      radius="sm"
+      tt="none"
       {...(onClick && {
         component: 'button' as const,
         type: 'button' as const,
