@@ -31,6 +31,7 @@ const article = (c: HTMLElement, name = 'Comment by Priya Raman') => within(c).g
 // ---- States ----
 
 export const ReadOnly: Story = {
+  args: { onResolve: undefined },
   play: async ({ canvasElement }) => {
     await expect(article(canvasElement)).toBeInTheDocument();
     await expect(within(canvasElement).getByText(BODY)).toBeVisible();

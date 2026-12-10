@@ -31,7 +31,8 @@ const meta: Meta<typeof AcceptChangesModal> = {
 export default meta;
 type Story = StoryObj<typeof AcceptChangesModal>;
 
-const dialog = () => within(document.body).findByRole('dialog');
+// Mantine attaches the title to the dialog one tick after it appears.
+const dialog = () => within(document.body).findByRole('dialog', { name: /^Accept/ });
 
 export const Open: Story = {
   play: async ({ step }) => {

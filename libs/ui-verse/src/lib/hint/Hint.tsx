@@ -24,6 +24,7 @@ export function HintTooltip({
       withArrow
       multiline
       w={240}
+      events={{ hover: true, focus: true, touch: false }}
       transitionProps={{ duration: 0 }}
     >
       <Text

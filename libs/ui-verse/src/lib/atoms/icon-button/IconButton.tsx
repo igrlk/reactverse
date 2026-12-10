@@ -25,7 +25,7 @@ export function IconButton({
   onClick,
 }: IconButtonProps) {
   return (
-    <Tooltip label={label} withArrow>
+    <Tooltip label={label} withArrow events={{ hover: true, focus: true, touch: false }}>
       <ActionIcon
         aria-label={label}
         variant={variant}

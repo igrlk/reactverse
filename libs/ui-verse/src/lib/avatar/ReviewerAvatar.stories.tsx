@@ -49,7 +49,7 @@ export const WithImage: Story = {
   },
 };
 export const InitialsFallback: Story = {
-  args: { name: 'Mei Lin' },
+  args: { name: 'Mei Lin', onClick: undefined },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     await expect(canvas.getByRole('img', { name: 'Mei Lin' })).toBeVisible();

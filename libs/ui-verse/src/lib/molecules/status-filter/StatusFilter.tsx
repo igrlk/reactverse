@@ -37,9 +37,9 @@ export function StatusFilter({ counts, value, defaultValue = 'all', onChange }: 
           value: o.value,
           label: (
             <span style={{ whiteSpace: 'nowrap' }}>
-              {o.label}
+              {o.label}{' '}
               {counts?.[o.value] !== undefined && (
-                <Text span size="xs" c="dimmed" ml={6}>
+                <Text span size="xs" c="dimmed" ml={2}>
                   {counts[o.value]}
                 </Text>
               )}

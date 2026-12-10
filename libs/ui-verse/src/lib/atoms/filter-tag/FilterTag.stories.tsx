@@ -20,6 +20,7 @@ type Story = StoryObj<typeof FilterTag>;
 const remove = (c: HTMLElement, label = 'Firefox') => within(c).getByRole('button', { name: `Remove filter ${label}` });
 
 export const ReadOnly: Story = {
+  args: { onRemove: undefined },
   play: async ({ canvasElement }) => {
     await expect(within(canvasElement).getByText('Firefox')).toBeVisible();
     await expect(within(canvasElement).queryByRole('button')).toBeNull();
